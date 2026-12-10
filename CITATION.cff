@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript (once published) and this repository."
+title: "Quantum Feature Extraction in Federated Learning for Multi-Center ECG Arrhythmia Classification"
+authors:
+  - family-names: "[Fill in]"
+    given-names: "[Fill in]"
+    affiliation: "[Fill in]"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "[Fill in GitHub URL after creating the repo]"

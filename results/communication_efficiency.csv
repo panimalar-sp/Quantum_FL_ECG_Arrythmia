@@ -1,0 +1,7 @@
+configuration,variant,final_f1,rounds_to_90pct_of_final,total_rounds
+A,quantum_fl,0.3334,3,20
+A,classical_fl,0.3355,4,20
+B,quantum_fl,0.4361,8,20
+B,classical_fl,0.3147,2,20
+C,quantum_fl,0.3628,13,20
+C,classical_fl,0.5057,16,20

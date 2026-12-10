@@ -1,0 +1,13 @@
+# Raw MIT-BIH recordings: ~220 MB, re-downloadable from PhysioNet via
+# data/download_mitbih.py. Not committed to keep the repo small and to avoid
+# redistributing the dataset directly (cite PhysioNet instead).
+data/*.dat
+data/*.hea
+data/*.atr
+data/*.pkl
+
+# Local/Colab artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

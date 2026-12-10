@@ -1,0 +1,18 @@
+# Core dependencies used across all scripts in src/.
+# Versions are NOT pinned here because the exact versions used for the
+# manuscript's reported results were not captured at the time. Before
+# submitting this repo as evidence of reproducibility, run the following in
+# the same Colab/Python environment you used for the final results and
+# replace this file with the output:
+#
+#     pip freeze | grep -iE "torch|pennylane|wfdb|scikit-learn|numpy|matplotlib|scipy"
+#
+# Reviewers may reasonably ask for exact pinned versions, so do not skip this.
+
+torch
+pennylane
+wfdb
+scikit-learn
+numpy
+matplotlib
+scipy

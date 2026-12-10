@@ -1,0 +1,22 @@
+{
+  "quantum_fl_qubits4": {
+    "round": 19,
+    "accuracy": 0.8623973567853845,
+    "f1_macro": 0.3366640933284718
+  },
+  "centralized_quantum_qubits4": {
+    "epoch": 19,
+    "accuracy": 0.9284777221709344,
+    "f1_macro": 0.6359858758815525
+  },
+  "quantum_fl_qubits8": {
+    "round": 19,
+    "accuracy": 0.8634663038725038,
+    "f1_macro": 0.353671085597935
+  },
+  "centralized_quantum_qubits8": {
+    "epoch": 19,
+    "accuracy": 0.9387298965064865,
+    "f1_macro": 0.6493750698185363
+  }
+}

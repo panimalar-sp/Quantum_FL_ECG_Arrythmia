@@ -1,0 +1,32 @@
+{
+  "42": {
+    "quantum_fl": {
+      "accuracy": 0.9257,
+      "f1_macro": 0.4361
+    },
+    "classical_fl": {
+      "accuracy": 0.8799,
+      "f1_macro": 0.3147
+    }
+  },
+  "43": {
+    "quantum_fl": {
+      "accuracy": 0.8776600913419492,
+      "f1_macro": 0.3411255786908207
+    },
+    "classical_fl": {
+      "accuracy": 0.8893207657176173,
+      "f1_macro": 0.3562448392385237
+    }
+  },
+  "44": {
+    "quantum_fl": {
+      "accuracy": 0.8820757008891696,
+      "f1_macro": 0.3370563427848789
+    },
+    "classical_fl": {
+      "accuracy": 0.8912589281376027,
+      "f1_macro": 0.3360108157216003
+    }
+  }
+}
