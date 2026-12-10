@@ -1,0 +1,18 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "torch": "2.14.1+cpu",
+  "pennylane": "0.45.1",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "wfdb": "6.2.0",
+  "matplotlib": "3.10.0",
+  "cuda_available": false,
+  "torch_threads": 1,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_cores": 2,
+  "ram": "MemTotal:       13286932 kB",
+  "pennylane_device": "default.qubit (statevector simulation, diff_method=backprop)"
+}
