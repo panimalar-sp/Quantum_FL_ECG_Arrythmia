@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the manuscript (once published) and this repository."
-title: "Quantum Feature Extraction in Federated Learning for Multi-Center ECG Arrhythmia Classification"
+title: "An Evaluation of Robustness in Quantum Feature Extraction for Federated ECG Arrhythmia Classification Across Class-Imbalance Handling Strategies"
 authors:
-  - family-names: "[Fill in]"
-    given-names: "[Fill in]"
-    affiliation: "[Fill in]"
+  - family-names: "S P"
+    given-names: "Panimalar"
+    affiliation: "Saveetha Engineering College"
 date-released: "2026-12-10"
 license: MIT
-repository-code: "[Fill in GitHub URL after creating the repo]"
+repository-code: "https://github.com/panimalar-sp/Quantum_FL_ECG_Arrythmia"
