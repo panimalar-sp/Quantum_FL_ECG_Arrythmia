@@ -31,7 +31,7 @@ np.random.seed(SEED)
 torch.manual_seed(SEED)
 
 import os as _os
-BASE_DIR = _os.environ.get('QFL_ECG_BASE_DIR', _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+BASE_DIR = (_os.environ.get('QFL_ECG_BASE_DIR') or (_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))) if '__file__' in globals() else _os.getcwd()))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 CHECKPOINT_DIR = os.path.join(BASE_DIR, 'checkpoints')
 

@@ -40,7 +40,7 @@ import os
 import numpy as np
 from scipy import stats
 
-BASE_DIR = os.environ.get('QFL_ECG_BASE_DIR', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+BASE_DIR = (os.environ.get('QFL_ECG_BASE_DIR') or (os.path.dirname(os.path.dirname(os.path.abspath(__file__))) if '__file__' in globals() else os.getcwd()))
 CONFUSION_FILE = os.path.join(BASE_DIR, 'results', 'confusion_matrices', 'full_results_with_confusion.json')
 
 CONFIGS = ['A', 'B', 'C']
