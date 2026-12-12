@@ -44,7 +44,7 @@ import torch.nn as nn
 import torch.optim as optim
 from torch.utils.data import Dataset, DataLoader
 import pennylane as qml
-from sklearn.metrics import accuracy_score, f1_score
+from sklearn.metrics import accuracy_score, f1_score, precision_recall_fscore_support, confusion_matrix
 
 try:
     from google.colab import drive
@@ -264,6 +264,24 @@ def evaluate(model, loader):
         return float('nan'), float('nan')
     return accuracy_score(targets, preds), f1_score(targets, preds, average='macro', zero_division=0)
 
+def evaluate_full(model, loader, labels=(0, 1, 2, 3, 4)):
+    """Test-set evaluation with macro-F1 averaged over ALL five AAMI classes
+    (a class with zero support contributes F1 = 0), matching the manuscript and
+    rerun_v7.py. Also returns per-class F1 and the confusion matrix."""
+    model.eval()
+    preds, targets = [], []
+    with torch.no_grad():
+        for xb, yb in loader:
+            preds.extend(model(xb).argmax(1).tolist())
+            targets.extend(yb.tolist())
+    labels = list(labels)
+    p, r, f, sup = precision_recall_fscore_support(targets, preds, labels=labels, zero_division=0)
+    return {'test_accuracy': float(accuracy_score(targets, preds)),
+            'test_f1_macro': float(np.mean(f)),
+            'f1_per_class': [float(x) for x in f],
+            'support': [int(x) for x in sup],
+            'confusion_matrix': confusion_matrix(targets, preds, labels=labels).tolist()}
+
 def save_checkpoint(state, name):
     torch.save(state, os.path.join(CHECKPOINT_DIR, name))
     print(f"  [checkpoint saved -> {name}]")
@@ -362,9 +380,10 @@ def train_federated(variant, config_name, seed, train_clients, val_X, val_y, tes
 
     if best_state is not None:
         global_model.load_state_dict(best_state)
-    test_acc, test_f1 = evaluate(global_model, test_loader)
-    print(f"[{run_name}] FINAL (val F1={best_val_f1:.4f}) -> Test Acc: {test_acc:.4f}  Test F1: {test_f1:.4f}")
-    return {'test_accuracy': test_acc, 'test_f1_macro': test_f1, 'best_val_f1': best_val_f1}
+    full = evaluate_full(global_model, test_loader)
+    print(f"[{run_name}] FINAL (val F1={best_val_f1:.4f}) -> Test Acc: {full['test_accuracy']:.4f}  Test F1(5): {full['test_f1_macro']:.4f}")
+    full['best_val_f1'] = best_val_f1
+    return full
 
 # ---------------------------------------------------------------------------
 # RUN PLAN: 4 factorial cells x 3 seeds x 3 variants = 36 federated runs.
