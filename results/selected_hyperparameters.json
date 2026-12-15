@@ -1,0 +1,7 @@
+{
+  "fl_lr": 0.01,
+  "os_scale": 1.0,
+  "mean_val_f1": 0.29568579473245743,
+  "n_runs": 6,
+  "selected_on": "validation only"
+}

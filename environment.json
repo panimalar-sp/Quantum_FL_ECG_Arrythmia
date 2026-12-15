@@ -7,7 +7,7 @@
   "numpy": "2.4.6",
   "scipy": "1.16.3",
   "sklearn": "1.6.1",
-  "wfdb": "6.2.0",
+  "wfdb": "6.3.0",
   "matplotlib": "3.10.0",
   "cuda_available": false,
   "torch_threads": 1,
