@@ -278,6 +278,14 @@ def make_model(variant):
                 self.qlayer = LowRank12(N_QUBITS)
             elif variant == 'quantum_noent':
                 self.qlayer = qml.qnn.TorchLayer(quantum_circuit_noent, weight_shapes)
+            elif variant == 'quantum_frozen':
+                # same circuit, parameters fixed at their random initial values (never trained)
+                self.qlayer = qml.qnn.TorchLayer(quantum_circuit, weight_shapes)
+                for _p in self.qlayer.parameters():
+                    _p.requires_grad_(False)
+            elif variant == 'classical_direct':
+                # no intermediate transformation: backbone features go straight to the classifier
+                self.qlayer = nn.Identity()
             else:
                 raise ValueError(variant)
             self.classifier = nn.Linear(N_QUBITS, 5)
