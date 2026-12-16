@@ -35,7 +35,9 @@ def counts(rec_list):
     return c
 
 rows = []
-for seed in [42, 43, 44, 45, 46, 47]:
+SEEDS = [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]   # 42-47 federated + centralized, 48-51 centralized only
+WHERE = {}                                          # (seed, record) -> split
+for seed in SEEDS:
     units = r.partition_clients_subject_disjoint(r.SUBJECT_UNITS, seed)
     for ci, recs in enumerate(units):
         _, _, _, man = r.split_client_by_recording(recs, r.patient_data, seed)
@@ -43,10 +45,20 @@ for seed in [42, 43, 44, 45, 46, 47]:
             rl = man[f'{split}_records']
             c = counts(rl)
             rows.append([seed, ci, split, len(rl), ' '.join(rl)] + c.tolist() + [int(c.sum())])
+            for rec in rl:
+                assert (seed, rec) not in WHERE, f'record {rec} appears in more than one partition at seed {seed}'
+                WHERE[(seed, rec)] = (ci, split)
+    # subject-level checks: records 201 and 202 (same subject) must share client and split
+    if ('201' in r.patient_data) and ('202' in r.patient_data):
+        assert WHERE[(seed, '201')] == WHERE[(seed, '202')], f'201/202 separated at seed {seed}'
 with open(os.path.join(OUT, 'partition_class_counts.csv'), 'w', newline='') as f:
     w = csv.writer(f)
     w.writerow(['seed', 'client', 'split', 'n_records', 'records'] + CLASSES + ['total'])
     w.writerows(rows)
+
+print('subject-disjointness assertions passed for seeds', SEEDS)
+for rec in ('114', '217'):
+    print('record', rec, 'split by seed:', {sd: WHERE[(sd, rec)][1] for sd in SEEDS if (sd, rec) in WHERE})
 
 # Lead audit: which signal is channel 0 in every one of the 48 database records?
 all48 = sorted(set(r.RECORDS_ALL) if hasattr(r, 'RECORDS_ALL') else
