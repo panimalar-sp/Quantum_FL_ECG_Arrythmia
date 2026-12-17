@@ -1,0 +1,235 @@
+  Client 0: 9 recordings -> train 6 recs / 14948 beats, val 1 recs / 2208 beats, test 2 recs / 4594 beats
+  Client 1: 9 recordings -> train 6 recs / 15040 beats, val 1 recs / 2124 beats, test 2 recs / 5347 beats
+  Client 2: 9 recordings -> train 6 recs / 13275 beats, val 1 recs / 2481 beats, test 2 recs / 4048 beats
+  Client 3: 10 recordings -> train 7 recs / 15549 beats, val 1 recs / 1762 beats, test 2 recs / 4040 beats
+  Client 4: 8 recordings -> train 5 recs / 11262 beats, val 1 recs / 2531 beats, test 2 recs / 3688 beats
+fed_main_v6    classical12_cfgB_seed44                    n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+  Client 0: 9 recordings -> train 6 recs / 15106 beats, val 1 recs / 2083 beats, test 2 recs / 5046 beats
+  Client 1: 9 recordings -> train 6 recs / 14722 beats, val 1 recs / 2655 beats, test 2 recs / 4005 beats
+  Client 2: 10 recordings -> train 7 recs / 15088 beats, val 1 recs / 2411 beats, test 2 recs / 5732 beats
+  Client 3: 9 recordings -> train 6 recs / 13131 beats, val 1 recs / 3077 beats, test 2 recs / 3910 beats
+  Client 4: 8 recordings -> train 5 recs / 9968 beats, val 1 recs / 2531 beats, test 2 recs / 3432 beats
+fed_main_v6    classical12_cfgC_seed42                    n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical12_cfgC_seed44                    n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical42_cfgA_seed42                    n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical42_cfgA_seed44                    n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical42_cfgB_seed42                    n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical42_cfgB_seed44                    n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical42_cfgC_seed42                    n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    classical42_cfgC_seed44                    n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    quantum_cfgA_seed42                        n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    quantum_cfgA_seed44                        n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    quantum_cfgB_seed42                        n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    quantum_cfgB_seed44                        n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    quantum_cfgC_seed42                        n= 22125  matches stored accuracy and macro-F1 (no stored confusion matrix)
+fed_main_v6    quantum_cfgC_seed44                        n= 21717  matches stored accuracy and macro-F1 (no stored confusion matrix)
+  Client 0: 9 recordings -> train 6 recs / 14740 beats, val 1 recs / 2531 beats, test 2 recs / 3379 beats
+  Client 1: 10 recordings -> train 7 recs / 15199 beats, val 1 recs / 2053 beats, test 2 recs / 3314 beats
+  Client 2: 9 recordings -> train 6 recs / 14586 beats, val 1 recs / 2953 beats, test 2 recs / 4247 beats
+  Client 3: 9 recordings -> train 6 recs / 13592 beats, val 1 recs / 2154 beats, test 2 recs / 4675 beats
+  Client 4: 8 recordings -> train 5 recs / 11774 beats, val 1 recs / 3362 beats, test 2 recs / 4338 beats
+fed_main_v7    classical12_cfgA_seed43                    n= 19953  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 14135 beats, val 1 recs / 1794 beats, test 2 recs / 5108 beats
+  Client 1: 9 recordings -> train 6 recs / 14121 beats, val 1 recs / 1879 beats, test 2 recs / 3486 beats
+  Client 2: 9 recordings -> train 6 recs / 12995 beats, val 1 recs / 1864 beats, test 2 recs / 4728 beats
+  Client 3: 10 recordings -> train 7 recs / 17069 beats, val 1 recs / 2474 beats, test 2 recs / 4614 beats
+  Client 4: 8 recordings -> train 5 recs / 12651 beats, val 1 recs / 2600 beats, test 2 recs / 3379 beats
+fed_main_v7    classical12_cfgA_seed45                    n= 21315  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 12073 beats, val 1 recs / 2600 beats, test 2 recs / 5062 beats
+  Client 1: 9 recordings -> train 6 recs / 14319 beats, val 1 recs / 2474 beats, test 2 recs / 5158 beats
+  Client 2: 10 recordings -> train 7 recs / 14533 beats, val 1 recs / 2277 beats, test 2 recs / 4275 beats
+  Client 3: 9 recordings -> train 6 recs / 15086 beats, val 1 recs / 2271 beats, test 2 recs / 4980 beats
+  Client 4: 8 recordings -> train 5 recs / 10818 beats, val 1 recs / 2154 beats, test 2 recs / 4817 beats
+fed_main_v7    classical12_cfgA_seed46                    n= 24292  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 12113 beats, val 1 recs / 2538 beats, test 2 recs / 3616 beats
+  Client 1: 9 recordings -> train 6 recs / 15028 beats, val 1 recs / 2531 beats, test 2 recs / 3671 beats
+  Client 2: 9 recordings -> train 6 recs / 12341 beats, val 1 recs / 2124 beats, test 2 recs / 5066 beats
+  Client 3: 10 recordings -> train 7 recs / 15512 beats, val 1 recs / 2254 beats, test 2 recs / 5161 beats
+  Client 4: 8 recordings -> train 5 recs / 13550 beats, val 1 recs / 2979 beats, test 2 recs / 4413 beats
+fed_main_v7    classical12_cfgA_seed47                    n= 21927  matches stored confusion matrix
+fed_main_v7    classical12_cfgB_seed43                    n= 19953  matches stored confusion matrix
+fed_main_v7    classical12_cfgB_seed45                    n= 21315  matches stored confusion matrix
+fed_main_v7    classical12_cfgB_seed46                    n= 24292  matches stored confusion matrix
+fed_main_v7    classical12_cfgB_seed47                    n= 21927  matches stored confusion matrix
+fed_main_v7    classical12_cfgC_seed43                    n= 19953  matches stored confusion matrix
+fed_main_v7    classical12_cfgC_seed45                    n= 21315  matches stored confusion matrix
+fed_main_v7    classical12_cfgC_seed46                    n= 24292  matches stored confusion matrix
+fed_main_v7    classical12_cfgC_seed47                    n= 21927  matches stored confusion matrix
+fed_main_v7    classical42_cfgA_seed43                    n= 19953  matches stored confusion matrix
+fed_main_v7    classical42_cfgA_seed45                    n= 21315  matches stored confusion matrix
+fed_main_v7    classical42_cfgA_seed46                    n= 24292  matches stored confusion matrix
+fed_main_v7    classical42_cfgA_seed47                    n= 21927  matches stored confusion matrix
+fed_main_v7    classical42_cfgB_seed43                    n= 19953  matches stored confusion matrix
+fed_main_v7    classical42_cfgB_seed45                    n= 21315  matches stored confusion matrix
+fed_main_v7    classical42_cfgB_seed46                    n= 24292  matches stored confusion matrix
+fed_main_v7    classical42_cfgB_seed47                    n= 21927  matches stored confusion matrix
+fed_main_v7    classical42_cfgC_seed43                    n= 19953  matches stored confusion matrix
+fed_main_v7    classical42_cfgC_seed45                    n= 21315  matches stored confusion matrix
+fed_main_v7    classical42_cfgC_seed46                    n= 24292  matches stored confusion matrix
+fed_main_v7    classical42_cfgC_seed47                    n= 21927  matches stored confusion matrix
+fed_main_v7    quantum_cfgA_seed43                        n= 19953  matches stored confusion matrix
+fed_main_v7    quantum_cfgA_seed45                        n= 21315  matches stored confusion matrix
+fed_main_v7    quantum_cfgA_seed46                        n= 24292  matches stored confusion matrix
+fed_main_v7    quantum_cfgA_seed47                        n= 21927  matches stored confusion matrix
+fed_main_v7    quantum_cfgB_seed43                        n= 19953  matches stored confusion matrix
+fed_main_v7    quantum_cfgB_seed45                        n= 21315  matches stored confusion matrix
+fed_main_v7    quantum_cfgB_seed46                        n= 24292  matches stored confusion matrix
+fed_main_v7    quantum_cfgB_seed47                        n= 21927  matches stored confusion matrix
+fed_main_v7    quantum_cfgC_seed43                        n= 19953  matches stored confusion matrix
+fed_main_v7    quantum_cfgC_seed45                        n= 21315  matches stored confusion matrix
+fed_main_v7    quantum_cfgC_seed46                        n= 24292  matches stored confusion matrix
+fed_main_v7    quantum_cfgC_seed47                        n= 21927  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgA_seed42               n= 22125  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgA_seed43               n= 19953  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgA_seed44               n= 21717  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgA_seed45               n= 21315  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgA_seed46               n= 24292  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgA_seed47               n= 21927  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgB_seed42               n= 22125  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgB_seed43               n= 19953  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgB_seed44               n= 21717  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgB_seed45               n= 21315  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgB_seed46               n= 24292  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgB_seed47               n= 21927  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgC_seed42               n= 22125  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgC_seed43               n= 19953  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgC_seed44               n= 21717  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgC_seed45               n= 21315  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgC_seed46               n= 24292  matches stored confusion matrix
+cent_v7_cent   classical12_cent_cfgC_seed47               n= 21927  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgA_seed42               n= 22125  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgA_seed43               n= 19953  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgA_seed44               n= 21717  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgA_seed45               n= 21315  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgA_seed46               n= 24292  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgA_seed47               n= 21927  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgB_seed42               n= 22125  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgB_seed43               n= 19953  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgB_seed44               n= 21717  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgB_seed45               n= 21315  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgB_seed46               n= 24292  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgB_seed47               n= 21927  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgC_seed42               n= 22125  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgC_seed43               n= 19953  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgC_seed44               n= 21717  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgC_seed45               n= 21315  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgC_seed46               n= 24292  matches stored confusion matrix
+cent_v7_cent   classical42_cent_cfgC_seed47               n= 21927  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgA_seed42                   n= 22125  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgA_seed43                   n= 19953  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgA_seed44                   n= 21717  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgA_seed45                   n= 21315  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgA_seed46                   n= 24292  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgA_seed47                   n= 21927  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgB_seed42                   n= 22125  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgB_seed43                   n= 19953  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgB_seed44                   n= 21717  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgB_seed45                   n= 21315  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgB_seed46                   n= 24292  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgB_seed47                   n= 21927  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgC_seed42                   n= 22125  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgC_seed43                   n= 19953  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgC_seed44                   n= 21717  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgC_seed45                   n= 21315  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgC_seed46                   n= 24292  matches stored confusion matrix
+cent_v7_cent   quantum_cent_cfgC_seed47                   n= 21927  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 13770 beats, val 1 recs / 2271 beats, test 2 recs / 4237 beats
+  Client 1: 9 recordings -> train 6 recs / 13990 beats, val 1 recs / 2254 beats, test 2 recs / 4734 beats
+  Client 2: 10 recordings -> train 7 recs / 15384 beats, val 1 recs / 1862 beats, test 2 recs / 5576 beats
+  Client 3: 9 recordings -> train 6 recs / 14805 beats, val 1 recs / 1762 beats, test 2 recs / 5608 beats
+  Client 4: 8 recordings -> train 5 recs / 10554 beats, val 1 recs / 1618 beats, test 2 recs / 4472 beats
+cent_v7_cent2  classical12_cent_cfgA_seed48               n= 24627  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 14531 beats, val 1 recs / 1534 beats, test 2 recs / 5204 beats
+  Client 1: 9 recordings -> train 6 recs / 13876 beats, val 1 recs / 2747 beats, test 2 recs / 4205 beats
+  Client 2: 10 recordings -> train 7 recs / 15971 beats, val 1 recs / 1952 beats, test 2 recs / 4033 beats
+  Client 3: 9 recordings -> train 6 recs / 11772 beats, val 1 recs / 3249 beats, test 2 recs / 4402 beats
+  Client 4: 8 recordings -> train 5 recs / 11460 beats, val 1 recs / 2531 beats, test 2 recs / 5430 beats
+cent_v7_cent2  classical12_cent_cfgA_seed49               n= 23274  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 13942 beats, val 1 recs / 2953 beats, test 2 recs / 5007 beats
+  Client 1: 10 recordings -> train 7 recs / 15700 beats, val 1 recs / 2208 beats, test 2 recs / 5726 beats
+  Client 2: 9 recordings -> train 6 recs / 12776 beats, val 1 recs / 2531 beats, test 2 recs / 4205 beats
+  Client 3: 9 recordings -> train 6 recs / 13489 beats, val 1 recs / 1618 beats, test 2 recs / 4129 beats
+  Client 4: 8 recordings -> train 5 recs / 12124 beats, val 1 recs / 2027 beats, test 2 recs / 4462 beats
+cent_v7_cent2  classical12_cent_cfgA_seed50               n= 23529  matches stored confusion matrix
+  Client 0: 9 recordings -> train 6 recs / 14404 beats, val 1 recs / 1517 beats, test 2 recs / 5893 beats
+  Client 1: 9 recordings -> train 6 recs / 12971 beats, val 1 recs / 1618 beats, test 2 recs / 5285 beats
+  Client 2: 10 recordings -> train 7 recs / 14183 beats, val 1 recs / 2083 beats, test 2 recs / 5258 beats
+  Client 3: 9 recordings -> train 6 recs / 14718 beats, val 1 recs / 2655 beats, test 2 recs / 5553 beats
+  Client 4: 8 recordings -> train 5 recs / 10977 beats, val 1 recs / 1794 beats, test 2 recs / 3988 beats
+cent_v7_cent2  classical12_cent_cfgA_seed51               n= 25977  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgB_seed48               n= 24627  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgB_seed49               n= 23274  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgB_seed50               n= 23529  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgB_seed51               n= 25977  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgC_seed48               n= 24627  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgC_seed49               n= 23274  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgC_seed50               n= 23529  matches stored confusion matrix
+cent_v7_cent2  classical12_cent_cfgC_seed51               n= 25977  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgA_seed48               n= 24627  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgA_seed49               n= 23274  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgA_seed50               n= 23529  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgA_seed51               n= 25977  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgB_seed48               n= 24627  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgB_seed49               n= 23274  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgB_seed50               n= 23529  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgB_seed51               n= 25977  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgC_seed48               n= 24627  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgC_seed49               n= 23274  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgC_seed50               n= 23529  matches stored confusion matrix
+cent_v7_cent2  classical42_cent_cfgC_seed51               n= 25977  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgA_seed48                   n= 24627  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgA_seed49                   n= 23274  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgA_seed50                   n= 23529  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgA_seed51                   n= 25977  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgB_seed48                   n= 24627  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgB_seed49                   n= 23274  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgB_seed50                   n= 23529  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgB_seed51                   n= 25977  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgC_seed48                   n= 24627  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgC_seed49                   n= 23274  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgC_seed50                   n= 23529  matches stored confusion matrix
+cent_v7_cent2  quantum_cent_cfgC_seed51                   n= 25977  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgA_seed42            n= 22125  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgA_seed43            n= 19953  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgA_seed44            n= 21717  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgB_seed42            n= 22125  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgB_seed43            n= 19953  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgB_seed44            n= 21717  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgC_seed42            n= 22125  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgC_seed43            n= 19953  matches stored confusion matrix
+arch_v7_arch   classical12_lowrank_cfgC_seed44            n= 21717  matches stored confusion matrix
+arch_v7_arch   classical42_cent_cfgA_seed42               n= 22125  matches stored confusion matrix
+arch_v7_arch   classical42_cent_cfgB_seed42               n= 22125  matches stored confusion matrix
+arch_v7_arch   classical42_cent_cfgC_seed42               n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_cent_cfgA_seed42                   n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_cent_cfgB_seed42                   n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_cent_cfgC_seed42                   n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgA_seed42                  n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgA_seed43                  n= 19953  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgA_seed44                  n= 21717  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgB_seed42                  n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgB_seed43                  n= 19953  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgB_seed44                  n= 21717  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgC_seed42                  n= 22125  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgC_seed43                  n= 19953  matches stored confusion matrix
+arch_v7_arch   quantum_noent_cfgC_seed44                  n= 21717  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgA_seed42               n= 22125  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgA_seed43               n= 19953  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgA_seed44               n= 21717  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgB_seed42               n= 22125  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgB_seed43               n= 19953  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgB_seed44               n= 21717  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgC_seed42               n= 22125  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgC_seed43               n= 19953  matches stored confusion matrix
+ctrl_direct    classical_direct_cfgC_seed44               n= 21717  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgA_seed42                 n= 22125  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgA_seed43                 n= 19953  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgA_seed44                 n= 21717  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgB_seed42                 n= 22125  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgB_seed43                 n= 19953  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgB_seed44                 n= 21717  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgC_seed42                 n= 22125  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgC_seed43                 n= 19953  matches stored confusion matrix
+ctrl_frozen    quantum_frozen_cfgC_seed44                 n= 21717  matches stored confusion matrix
+
+exported 183 runs; 0 with a confusion-matrix mismatch. Manifest: /content/drive/MyDrive/quantum_fl_ecg/predictions/predictions_manifest.csv

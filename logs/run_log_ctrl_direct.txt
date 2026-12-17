@@ -1,0 +1,84 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Loaded 45 cached recordings
+Subject units after merging known duplicates: 44 (from 45 recordings)
+
+======================================================================
+Building corrected dataset for seed 42
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 15106 beats, val 1 recs / 2083 beats, test 2 recs / 5046 beats
+  Client 1: 9 recordings -> train 6 recs / 14722 beats, val 1 recs / 2655 beats, test 2 recs / 4005 beats
+  Client 2: 10 recordings -> train 7 recs / 15088 beats, val 1 recs / 2411 beats, test 2 recs / 5732 beats
+  Client 3: 9 recordings -> train 6 recs / 13131 beats, val 1 recs / 3077 beats, test 2 recs / 3910 beats
+  Client 4: 8 recordings -> train 5 recs / 9968 beats, val 1 recs / 2531 beats, test 2 recs / 3432 beats
+Pooled: val=12757 beats, test=22125 beats
+
+--- FEDERATED: classical_direct_cfgA_seed42 ---
+  [resuming from checkpoint -> classical_direct_cfgA_seed42_ckpt.pt]
+[classical_direct_cfgA_seed42] FINAL (val F1=0.3240) -> Test Acc: 0.8940  Test macro-F1(5): 0.2692
+
+--- FEDERATED: classical_direct_cfgB_seed42 ---
+  [resuming from checkpoint -> classical_direct_cfgB_seed42_ckpt.pt]
+[classical_direct_cfgB_seed42] FINAL (val F1=0.3774) -> Test Acc: 0.5747  Test macro-F1(5): 0.1812
+
+--- FEDERATED: classical_direct_cfgC_seed42 ---
+  [resuming from checkpoint -> classical_direct_cfgC_seed42_ckpt.pt]
+[classical_direct_cfgC_seed42] FINAL (val F1=0.4331) -> Test Acc: 0.7850  Test macro-F1(5): 0.2879
+
+======================================================================
+Building corrected dataset for seed 43
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 14740 beats, val 1 recs / 2531 beats, test 2 recs / 3379 beats
+  Client 1: 10 recordings -> train 7 recs / 15199 beats, val 1 recs / 2053 beats, test 2 recs / 3314 beats
+  Client 2: 9 recordings -> train 6 recs / 14586 beats, val 1 recs / 2953 beats, test 2 recs / 4247 beats
+  Client 3: 9 recordings -> train 6 recs / 13592 beats, val 1 recs / 2154 beats, test 2 recs / 4675 beats
+  Client 4: 8 recordings -> train 5 recs / 11774 beats, val 1 recs / 3362 beats, test 2 recs / 4338 beats
+Pooled: val=13053 beats, test=19953 beats
+
+--- FEDERATED: classical_direct_cfgA_seed43 ---
+  [resuming from checkpoint -> classical_direct_cfgA_seed43_ckpt.pt]
+[classical_direct_cfgA_seed43] FINAL (val F1=0.3196) -> Test Acc: 0.9066  Test macro-F1(5): 0.3560
+
+--- FEDERATED: classical_direct_cfgB_seed43 ---
+  [resuming from checkpoint -> classical_direct_cfgB_seed43_ckpt.pt]
+[classical_direct_cfgB_seed43] FINAL (val F1=0.2743) -> Test Acc: 0.8645  Test macro-F1(5): 0.3287
+
+--- FEDERATED: classical_direct_cfgC_seed43 ---
+  [resuming from checkpoint -> classical_direct_cfgC_seed43_ckpt.pt]
+[classical_direct_cfgC_seed43] FINAL (val F1=0.2813) -> Test Acc: 0.8338  Test macro-F1(5): 0.3527
+
+======================================================================
+Building corrected dataset for seed 44
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 14948 beats, val 1 recs / 2208 beats, test 2 recs / 4594 beats
+  Client 1: 9 recordings -> train 6 recs / 15040 beats, val 1 recs / 2124 beats, test 2 recs / 5347 beats
+  Client 2: 9 recordings -> train 6 recs / 13275 beats, val 1 recs / 2481 beats, test 2 recs / 4048 beats
+  Client 3: 10 recordings -> train 7 recs / 15549 beats, val 1 recs / 1762 beats, test 2 recs / 4040 beats
+  Client 4: 8 recordings -> train 5 recs / 11262 beats, val 1 recs / 2531 beats, test 2 recs / 3688 beats
+Pooled: val=11106 beats, test=21717 beats
+
+--- FEDERATED: classical_direct_cfgA_seed44 ---
+  [resuming from checkpoint -> classical_direct_cfgA_seed44_ckpt.pt]
+[classical_direct_cfgA_seed44] FINAL (val F1=0.2310) -> Test Acc: 0.9690  Test macro-F1(5): 0.3723
+
+--- FEDERATED: classical_direct_cfgB_seed44 ---
+  [resuming from checkpoint -> classical_direct_cfgB_seed44_ckpt.pt]
+[classical_direct_cfgB_seed44] FINAL (val F1=0.1842) -> Test Acc: 0.8766  Test macro-F1(5): 0.2065
+
+--- FEDERATED: classical_direct_cfgC_seed44 ---
+  [resuming from checkpoint -> classical_direct_cfgC_seed44_ckpt.pt]
+[classical_direct_cfgC_seed44] FINAL (val F1=0.1783) -> Test Acc: 0.8621  Test macro-F1(5): 0.3369
+
+======================================================================
+ALL RUNS COMPLETE
+======================================================================
+classical_direct_cfgA_seed42                  Acc=0.8940  F1=0.2692
+classical_direct_cfgB_seed42                  Acc=0.5747  F1=0.1812
+classical_direct_cfgC_seed42                  Acc=0.7850  F1=0.2879
+classical_direct_cfgA_seed43                  Acc=0.9066  F1=0.3560
+classical_direct_cfgB_seed43                  Acc=0.8645  F1=0.3287
+classical_direct_cfgC_seed43                  Acc=0.8338  F1=0.3527
+classical_direct_cfgA_seed44                  Acc=0.9690  F1=0.3723
+classical_direct_cfgB_seed44                  Acc=0.8766  F1=0.2065
+classical_direct_cfgC_seed44                  Acc=0.8621  F1=0.3369
+
+Saved to /content/drive/MyDrive/quantum_fl_ecg/results_v7_ctrl_direct

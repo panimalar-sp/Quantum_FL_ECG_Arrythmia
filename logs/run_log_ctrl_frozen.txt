@@ -1,0 +1,116 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Loaded 45 cached recordings
+Subject units after merging known duplicates: 44 (from 45 recordings)
+
+======================================================================
+Building corrected dataset for seed 42
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 15106 beats, val 1 recs / 2083 beats, test 2 recs / 5046 beats
+  Client 1: 9 recordings -> train 6 recs / 14722 beats, val 1 recs / 2655 beats, test 2 recs / 4005 beats
+  Client 2: 10 recordings -> train 7 recs / 15088 beats, val 1 recs / 2411 beats, test 2 recs / 5732 beats
+  Client 3: 9 recordings -> train 6 recs / 13131 beats, val 1 recs / 3077 beats, test 2 recs / 3910 beats
+  Client 4: 8 recordings -> train 5 recs / 9968 beats, val 1 recs / 2531 beats, test 2 recs / 3432 beats
+Pooled: val=12757 beats, test=22125 beats
+
+--- FEDERATED: quantum_frozen_cfgA_seed42 ---
+  [resuming from checkpoint -> quantum_frozen_cfgA_seed42_ckpt.pt]
+[quantum_frozen_cfgA_seed42] FINAL (val F1=0.4288) -> Test Acc: 0.9702  Test macro-F1(5): 0.3393
+
+--- FEDERATED: quantum_frozen_cfgB_seed42 ---
+  [resuming from checkpoint -> quantum_frozen_cfgB_seed42_ckpt.pt]
+[quantum_frozen_cfgB_seed42] FINAL (val F1=0.3527) -> Test Acc: 0.9544  Test macro-F1(5): 0.3233
+
+--- FEDERATED: quantum_frozen_cfgC_seed42 ---
+  [resuming from checkpoint -> quantum_frozen_cfgC_seed42_ckpt.pt]
+[quantum_frozen_cfgC_seed42] FINAL (val F1=0.2389) -> Test Acc: 0.9539  Test macro-F1(5): 0.1953
+
+======================================================================
+Building corrected dataset for seed 43
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 14740 beats, val 1 recs / 2531 beats, test 2 recs / 3379 beats
+  Client 1: 10 recordings -> train 7 recs / 15199 beats, val 1 recs / 2053 beats, test 2 recs / 3314 beats
+  Client 2: 9 recordings -> train 6 recs / 14586 beats, val 1 recs / 2953 beats, test 2 recs / 4247 beats
+  Client 3: 9 recordings -> train 6 recs / 13592 beats, val 1 recs / 2154 beats, test 2 recs / 4675 beats
+  Client 4: 8 recordings -> train 5 recs / 11774 beats, val 1 recs / 3362 beats, test 2 recs / 4338 beats
+Pooled: val=13053 beats, test=19953 beats
+
+--- FEDERATED: quantum_frozen_cfgA_seed43 ---
+  [resuming from checkpoint -> quantum_frozen_cfgA_seed43_ckpt.pt]
+[quantum_frozen_cfgA_seed43] FINAL (val F1=0.2780) -> Test Acc: 0.9104  Test macro-F1(5): 0.3646
+
+--- FEDERATED: quantum_frozen_cfgB_seed43 ---
+  [resuming from checkpoint -> quantum_frozen_cfgB_seed43_ckpt.pt]
+[quantum_frozen_cfgB_seed43] FINAL (val F1=0.3014) -> Test Acc: 0.8867  Test macro-F1(5): 0.3231
+
+--- FEDERATED: quantum_frozen_cfgC_seed43 ---
+  [resuming from checkpoint -> quantum_frozen_cfgC_seed43_ckpt.pt]
+[quantum_frozen_cfgC_seed43] FINAL (val F1=0.2597) -> Test Acc: 0.6562  Test macro-F1(5): 0.2853
+
+======================================================================
+Building corrected dataset for seed 44
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 14948 beats, val 1 recs / 2208 beats, test 2 recs / 4594 beats
+  Client 1: 9 recordings -> train 6 recs / 15040 beats, val 1 recs / 2124 beats, test 2 recs / 5347 beats
+  Client 2: 9 recordings -> train 6 recs / 13275 beats, val 1 recs / 2481 beats, test 2 recs / 4048 beats
+  Client 3: 10 recordings -> train 7 recs / 15549 beats, val 1 recs / 1762 beats, test 2 recs / 4040 beats
+  Client 4: 8 recordings -> train 5 recs / 11262 beats, val 1 recs / 2531 beats, test 2 recs / 3688 beats
+Pooled: val=11106 beats, test=21717 beats
+
+--- FEDERATED: quantum_frozen_cfgA_seed44 ---
+  [resuming from checkpoint -> quantum_frozen_cfgA_seed44_ckpt.pt]
+[quantum_frozen_cfgA_seed44] FINAL (val F1=0.2821) -> Test Acc: 0.9387  Test macro-F1(5): 0.3327
+
+--- FEDERATED: quantum_frozen_cfgB_seed44 ---
+  [resuming from checkpoint -> quantum_frozen_cfgB_seed44_ckpt.pt]
+[quantum_frozen_cfgB_seed44] FINAL (val F1=0.2165) -> Test Acc: 0.9351  Test macro-F1(5): 0.3441
+
+--- FEDERATED: quantum_frozen_cfgC_seed44 ---
+  [resuming from checkpoint -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 5/20 - Val Acc: 0.6593  Val F1: 0.2188  (187.7s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 6/20 - Val Acc: 0.6528  Val F1: 0.1964  (181.4s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 7/20 - Val Acc: 0.6623  Val F1: 0.1918  (183.2s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 8/20 - Val Acc: 0.6795  Val F1: 0.1877  (182.8s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 9/20 - Val Acc: 0.6453  Val F1: 0.1853  (182.2s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 10/20 - Val Acc: 0.6297  Val F1: 0.1874  (184.3s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 11/20 - Val Acc: 0.6842  Val F1: 0.2134  (183.5s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 12/20 - Val Acc: 0.6380  Val F1: 0.2193  (183.8s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 13/20 - Val Acc: 0.6406  Val F1: 0.1993  (191.3s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 14/20 - Val Acc: 0.4854  Val F1: 0.1724  (184.2s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 15/20 - Val Acc: 0.3938  Val F1: 0.1484  (185.1s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 16/20 - Val Acc: 0.5215  Val F1: 0.1805  (181.6s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 17/20 - Val Acc: 0.5319  Val F1: 0.1836  (176.4s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 18/20 - Val Acc: 0.5018  Val F1: 0.1751  (175.7s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 19/20 - Val Acc: 0.5577  Val F1: 0.1875  (178.5s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] Round 20/20 - Val Acc: 0.5273  Val F1: 0.1780  (178.4s)
+  [checkpoint saved -> quantum_frozen_cfgC_seed44_ckpt.pt]
+[quantum_frozen_cfgC_seed44] FINAL (val F1=0.2640) -> Test Acc: 0.8200  Test macro-F1(5): 0.2661
+
+======================================================================
+ALL RUNS COMPLETE
+======================================================================
+quantum_frozen_cfgA_seed42                    Acc=0.9702  F1=0.3393
+quantum_frozen_cfgB_seed42                    Acc=0.9544  F1=0.3233
+quantum_frozen_cfgC_seed42                    Acc=0.9539  F1=0.1953
+quantum_frozen_cfgA_seed43                    Acc=0.9104  F1=0.3646
+quantum_frozen_cfgB_seed43                    Acc=0.8867  F1=0.3231
+quantum_frozen_cfgC_seed43                    Acc=0.6562  F1=0.2853
+quantum_frozen_cfgA_seed44                    Acc=0.9387  F1=0.3327
+quantum_frozen_cfgB_seed44                    Acc=0.9351  F1=0.3441
+quantum_frozen_cfgC_seed44                    Acc=0.8200  F1=0.2661
+
+Saved to /content/drive/MyDrive/quantum_fl_ecg/results_v7_ctrl_frozen
