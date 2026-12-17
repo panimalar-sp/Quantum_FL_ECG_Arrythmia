@@ -351,6 +351,12 @@ if _os_scale != 1.0:
 if os.environ.get('QFL_FL_LR'):
     for _c in CONFIGS.values():
         _c['fl_lr'] = float(os.environ['QFL_FL_LR'])
+if os.environ.get('QFL_LOCAL_EPOCHS'):
+    for _c in CONFIGS.values():
+        _c['local_epochs'] = int(os.environ['QFL_LOCAL_EPOCHS'])
+if os.environ.get('QFL_LOCAL_EPOCHS'):
+    for _c in CONFIGS.values():
+        _c['local_epochs'] = int(os.environ['QFL_LOCAL_EPOCHS'])
 
 def compute_class_weights(train_clients, weighted):
     if not weighted:
