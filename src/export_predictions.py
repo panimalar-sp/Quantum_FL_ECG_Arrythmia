@@ -47,6 +47,8 @@ RUN_SETS = [
     # main federated comparison: seeds 42 and 44 come from the v6 folder, 43 and 45-47 from v7
     ('fed_main_v6', 'v6', lambda cent, v, s: (not cent) and s in (42, 44) and v in MAIN3),
     ('fed_main_v7', 'v7', lambda cent, v, s: (not cent) and v in MAIN3),
+    # federated seeds 48-51 (notebook 2)
+    ('fed_v7_fed2', 'v7_fed2', lambda cent, v, s: (not cent) and v in MAIN3),
     # centralized comparison, seeds 42-47 and 48-51
     ('cent_v7_cent', 'v7_cent', lambda cent, v, s: cent),
     ('cent_v7_cent2', 'v7_cent2', lambda cent, v, s: cent),
