@@ -377,6 +377,9 @@ def train_federated(variant, config_name, seed, train_clients, val_X, val_y, tes
     ckpt_name = f"{run_name}_ckpt.pt"
     ckpt = load_checkpoint(ckpt_name)
 
+    if os.environ.get('QFL_INIT_SEED'):
+        torch.manual_seed(int(os.environ['QFL_INIT_SEED']))
+        np.random.seed(int(os.environ['QFL_INIT_SEED']))
     global_model = make_model(variant)
     start_round, history, best_val_f1, best_state = 0, [], -1.0, None
     if ckpt is not None:
