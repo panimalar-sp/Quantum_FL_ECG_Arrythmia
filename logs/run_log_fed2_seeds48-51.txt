@@ -1,0 +1,345 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Loaded 45 cached recordings
+Subject units after merging known duplicates: 44 (from 45 recordings)
+
+======================================================================
+Building corrected dataset for seed 48
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 13770 beats, val 1 recs / 2271 beats, test 2 recs / 4237 beats
+  Client 1: 9 recordings -> train 6 recs / 13990 beats, val 1 recs / 2254 beats, test 2 recs / 4734 beats
+  Client 2: 10 recordings -> train 7 recs / 15384 beats, val 1 recs / 1862 beats, test 2 recs / 5576 beats
+  Client 3: 9 recordings -> train 6 recs / 14805 beats, val 1 recs / 1762 beats, test 2 recs / 5608 beats
+  Client 4: 8 recordings -> train 5 recs / 10554 beats, val 1 recs / 1618 beats, test 2 recs / 4472 beats
+Pooled: val=9767 beats, test=24627 beats
+
+--- FEDERATED: quantum_cfgA_seed48 ---
+  [resuming from checkpoint -> quantum_cfgA_seed48_ckpt.pt]
+[quantum_cfgA_seed48] FINAL (val F1=0.3564) -> Test Acc: 0.8613  Test macro-F1(5): 0.2707
+
+--- FEDERATED: classical42_cfgA_seed48 ---
+  [resuming from checkpoint -> classical42_cfgA_seed48_ckpt.pt]
+[classical42_cfgA_seed48] FINAL (val F1=0.3546) -> Test Acc: 0.9157  Test macro-F1(5): 0.2600
+
+--- FEDERATED: classical12_cfgA_seed48 ---
+  [resuming from checkpoint -> classical12_cfgA_seed48_ckpt.pt]
+[classical12_cfgA_seed48] FINAL (val F1=0.2695) -> Test Acc: 0.7912  Test macro-F1(5): 0.2679
+
+--- FEDERATED: quantum_cfgB_seed48 ---
+  [resuming from checkpoint -> quantum_cfgB_seed48_ckpt.pt]
+[quantum_cfgB_seed48] FINAL (val F1=0.3218) -> Test Acc: 0.8037  Test macro-F1(5): 0.2699
+
+--- FEDERATED: classical42_cfgB_seed48 ---
+  [resuming from checkpoint -> classical42_cfgB_seed48_ckpt.pt]
+[classical42_cfgB_seed48] FINAL (val F1=0.2794) -> Test Acc: 0.9496  Test macro-F1(5): 0.3467
+
+--- FEDERATED: classical12_cfgB_seed48 ---
+  [resuming from checkpoint -> classical12_cfgB_seed48_ckpt.pt]
+[classical12_cfgB_seed48] FINAL (val F1=0.2651) -> Test Acc: 0.8937  Test macro-F1(5): 0.3024
+
+--- FEDERATED: quantum_cfgC_seed48 ---
+  [resuming from checkpoint -> quantum_cfgC_seed48_ckpt.pt]
+[quantum_cfgC_seed48] FINAL (val F1=0.3094) -> Test Acc: 0.9097  Test macro-F1(5): 0.2826
+
+--- FEDERATED: classical42_cfgC_seed48 ---
+  [resuming from checkpoint -> classical42_cfgC_seed48_ckpt.pt]
+[classical42_cfgC_seed48] FINAL (val F1=0.2606) -> Test Acc: 0.8551  Test macro-F1(5): 0.2740
+
+--- FEDERATED: classical12_cfgC_seed48 ---
+  [resuming from checkpoint -> classical12_cfgC_seed48_ckpt.pt]
+[classical12_cfgC_seed48] FINAL (val F1=0.3116) -> Test Acc: 0.8998  Test macro-F1(5): 0.1945
+
+======================================================================
+Building corrected dataset for seed 49
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 14531 beats, val 1 recs / 1534 beats, test 2 recs / 5204 beats
+  Client 1: 9 recordings -> train 6 recs / 13876 beats, val 1 recs / 2747 beats, test 2 recs / 4205 beats
+  Client 2: 10 recordings -> train 7 recs / 15971 beats, val 1 recs / 1952 beats, test 2 recs / 4033 beats
+  Client 3: 9 recordings -> train 6 recs / 11772 beats, val 1 recs / 3249 beats, test 2 recs / 4402 beats
+  Client 4: 8 recordings -> train 5 recs / 11460 beats, val 1 recs / 2531 beats, test 2 recs / 5430 beats
+Pooled: val=12013 beats, test=23274 beats
+
+--- FEDERATED: quantum_cfgA_seed49 ---
+  [resuming from checkpoint -> quantum_cfgA_seed49_ckpt.pt]
+[quantum_cfgA_seed49] FINAL (val F1=0.3418) -> Test Acc: 0.9435  Test macro-F1(5): 0.3511
+
+--- FEDERATED: classical42_cfgA_seed49 ---
+  [resuming from checkpoint -> classical42_cfgA_seed49_ckpt.pt]
+[classical42_cfgA_seed49] FINAL (val F1=0.3680) -> Test Acc: 0.9249  Test macro-F1(5): 0.3074
+
+--- FEDERATED: classical12_cfgA_seed49 ---
+  [resuming from checkpoint -> classical12_cfgA_seed49_ckpt.pt]
+[classical12_cfgA_seed49] FINAL (val F1=0.2591) -> Test Acc: 0.9577  Test macro-F1(5): 0.3710
+
+--- FEDERATED: quantum_cfgB_seed49 ---
+  [resuming from checkpoint -> quantum_cfgB_seed49_ckpt.pt]
+[quantum_cfgB_seed49] FINAL (val F1=0.2494) -> Test Acc: 0.9246  Test macro-F1(5): 0.3335
+
+--- FEDERATED: classical42_cfgB_seed49 ---
+  [resuming from checkpoint -> classical42_cfgB_seed49_ckpt.pt]
+[classical42_cfgB_seed49] FINAL (val F1=0.3177) -> Test Acc: 0.9327  Test macro-F1(5): 0.3605
+
+--- FEDERATED: classical12_cfgB_seed49 ---
+  [resuming from checkpoint -> classical12_cfgB_seed49_ckpt.pt]
+[classical12_cfgB_seed49] FINAL (val F1=0.4030) -> Test Acc: 0.9403  Test macro-F1(5): 0.3444
+
+--- FEDERATED: quantum_cfgC_seed49 ---
+  [resuming from checkpoint -> quantum_cfgC_seed49_ckpt.pt]
+[quantum_cfgC_seed49] FINAL (val F1=0.3151) -> Test Acc: 0.9221  Test macro-F1(5): 0.3491
+
+--- FEDERATED: classical42_cfgC_seed49 ---
+  [resuming from checkpoint -> classical42_cfgC_seed49_ckpt.pt]
+[classical42_cfgC_seed49] FINAL (val F1=0.3403) -> Test Acc: 0.9224  Test macro-F1(5): 0.4118
+
+--- FEDERATED: classical12_cfgC_seed49 ---
+  [resuming from checkpoint -> classical12_cfgC_seed49_ckpt.pt]
+[classical12_cfgC_seed49] FINAL (val F1=0.3396) -> Test Acc: 0.9157  Test macro-F1(5): 0.3517
+
+======================================================================
+Building corrected dataset for seed 50
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 13942 beats, val 1 recs / 2953 beats, test 2 recs / 5007 beats
+  Client 1: 10 recordings -> train 7 recs / 15700 beats, val 1 recs / 2208 beats, test 2 recs / 5726 beats
+  Client 2: 9 recordings -> train 6 recs / 12776 beats, val 1 recs / 2531 beats, test 2 recs / 4205 beats
+  Client 3: 9 recordings -> train 6 recs / 13489 beats, val 1 recs / 1618 beats, test 2 recs / 4129 beats
+  Client 4: 8 recordings -> train 5 recs / 12124 beats, val 1 recs / 2027 beats, test 2 recs / 4462 beats
+Pooled: val=11337 beats, test=23529 beats
+
+--- FEDERATED: quantum_cfgA_seed50 ---
+  [resuming from checkpoint -> quantum_cfgA_seed50_ckpt.pt]
+[quantum_cfgA_seed50] FINAL (val F1=0.2410) -> Test Acc: 0.9330  Test macro-F1(5): 0.3203
+
+--- FEDERATED: classical42_cfgA_seed50 ---
+  [resuming from checkpoint -> classical42_cfgA_seed50_ckpt.pt]
+[classical42_cfgA_seed50] FINAL (val F1=0.3395) -> Test Acc: 0.9787  Test macro-F1(5): 0.3738
+
+--- FEDERATED: classical12_cfgA_seed50 ---
+  [resuming from checkpoint -> classical12_cfgA_seed50_ckpt.pt]
+[classical12_cfgA_seed50] FINAL (val F1=0.2422) -> Test Acc: 0.8946  Test macro-F1(5): 0.2930
+
+--- FEDERATED: quantum_cfgB_seed50 ---
+  [resuming from checkpoint -> quantum_cfgB_seed50_ckpt.pt]
+[quantum_cfgB_seed50] FINAL (val F1=0.3036) -> Test Acc: 0.9583  Test macro-F1(5): 0.3438
+
+--- FEDERATED: classical42_cfgB_seed50 ---
+  [resuming from checkpoint -> classical42_cfgB_seed50_ckpt.pt]
+[classical42_cfgB_seed50] FINAL (val F1=0.2458) -> Test Acc: 0.9000  Test macro-F1(5): 0.3004
+
+--- FEDERATED: classical12_cfgB_seed50 ---
+  [resuming from checkpoint -> classical12_cfgB_seed50_ckpt.pt]
+[classical12_cfgB_seed50] FINAL (val F1=0.2364) -> Test Acc: 0.8988  Test macro-F1(5): 0.3004
+
+--- FEDERATED: quantum_cfgC_seed50 ---
+  [resuming from checkpoint -> quantum_cfgC_seed50_ckpt.pt]
+[quantum_cfgC_seed50] FINAL (val F1=0.2967) -> Test Acc: 0.9303  Test macro-F1(5): 0.3320
+
+--- FEDERATED: classical42_cfgC_seed50 ---
+  [resuming from checkpoint -> classical42_cfgC_seed50_ckpt.pt]
+[classical42_cfgC_seed50] FINAL (val F1=0.2343) -> Test Acc: 0.8595  Test macro-F1(5): 0.2884
+
+--- FEDERATED: classical12_cfgC_seed50 ---
+  [resuming from checkpoint -> classical12_cfgC_seed50_ckpt.pt]
+[classical12_cfgC_seed50] FINAL (val F1=0.2887) -> Test Acc: 0.9282  Test macro-F1(5): 0.3386
+
+======================================================================
+Building corrected dataset for seed 51
+======================================================================
+  Client 0: 9 recordings -> train 6 recs / 14404 beats, val 1 recs / 1517 beats, test 2 recs / 5893 beats
+  Client 1: 9 recordings -> train 6 recs / 12971 beats, val 1 recs / 1618 beats, test 2 recs / 5285 beats
+  Client 2: 10 recordings -> train 7 recs / 14183 beats, val 1 recs / 2083 beats, test 2 recs / 5258 beats
+  Client 3: 9 recordings -> train 6 recs / 14718 beats, val 1 recs / 2655 beats, test 2 recs / 5553 beats
+  Client 4: 8 recordings -> train 5 recs / 10977 beats, val 1 recs / 1794 beats, test 2 recs / 3988 beats
+Pooled: val=9667 beats, test=25977 beats
+
+--- FEDERATED: quantum_cfgA_seed51 ---
+  [resuming from checkpoint -> quantum_cfgA_seed51_ckpt.pt]
+[quantum_cfgA_seed51] FINAL (val F1=0.4863) -> Test Acc: 0.7372  Test macro-F1(5): 0.2691
+
+--- FEDERATED: classical42_cfgA_seed51 ---
+  [resuming from checkpoint -> classical42_cfgA_seed51_ckpt.pt]
+[classical42_cfgA_seed51] FINAL (val F1=0.4930) -> Test Acc: 0.7435  Test macro-F1(5): 0.2730
+
+--- FEDERATED: classical12_cfgA_seed51 ---
+  [resuming from checkpoint -> classical12_cfgA_seed51_ckpt.pt]
+[classical12_cfgA_seed51] FINAL (val F1=0.4896) -> Test Acc: 0.7400  Test macro-F1(5): 0.2759
+
+--- FEDERATED: quantum_cfgB_seed51 ---
+  [resuming from checkpoint -> quantum_cfgB_seed51_ckpt.pt]
+[quantum_cfgB_seed51] FINAL (val F1=0.4884) -> Test Acc: 0.7173  Test macro-F1(5): 0.2674
+
+--- FEDERATED: classical42_cfgB_seed51 ---
+  [resuming from checkpoint -> classical42_cfgB_seed51_ckpt.pt]
+[classical42_cfgB_seed51] FINAL (val F1=0.4754) -> Test Acc: 0.7295  Test macro-F1(5): 0.2625
+
+--- FEDERATED: classical12_cfgB_seed51 ---
+  [resuming from checkpoint -> classical12_cfgB_seed51_ckpt.pt]
+[classical12_cfgB_seed51] FINAL (val F1=0.4923) -> Test Acc: 0.7088  Test macro-F1(5): 0.2915
+
+--- FEDERATED: quantum_cfgC_seed51 ---
+  [resuming from checkpoint -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 9/20 - Val Acc: 0.7971  Val F1: 0.4542  (145.6s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 10/20 - Val Acc: 0.7543  Val F1: 0.4243  (144.8s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 11/20 - Val Acc: 0.8222  Val F1: 0.4361  (145.1s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 12/20 - Val Acc: 0.8097  Val F1: 0.4314  (145.5s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 13/20 - Val Acc: 0.9600  Val F1: 0.4568  (143.5s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 14/20 - Val Acc: 0.9606  Val F1: 0.4579  (146.0s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 15/20 - Val Acc: 0.8186  Val F1: 0.4370  (145.4s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 16/20 - Val Acc: 0.9168  Val F1: 0.4607  (144.5s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 17/20 - Val Acc: 0.8860  Val F1: 0.4665  (146.3s)
+  [new best val F1: 0.4665]
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 18/20 - Val Acc: 0.8815  Val F1: 0.4549  (144.1s)
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 19/20 - Val Acc: 0.9483  Val F1: 0.4782  (145.5s)
+  [new best val F1: 0.4782]
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] Round 20/20 - Val Acc: 0.9699  Val F1: 0.4784  (145.7s)
+  [new best val F1: 0.4784]
+  [checkpoint saved -> quantum_cfgC_seed51_ckpt.pt]
+[quantum_cfgC_seed51] FINAL (val F1=0.4784) -> Test Acc: 0.6408  Test macro-F1(5): 0.2680
+
+--- FEDERATED: classical42_cfgC_seed51 ---
+[classical42_cfgC_seed51] Round 1/20 - Val Acc: 0.9732  Val F1: 0.3717  (59.3s)
+  [new best val F1: 0.3717]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 2/20 - Val Acc: 0.9768  Val F1: 0.4071  (59.2s)
+  [new best val F1: 0.4071]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 3/20 - Val Acc: 0.9590  Val F1: 0.3463  (59.0s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 4/20 - Val Acc: 0.9777  Val F1: 0.3973  (57.9s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 5/20 - Val Acc: 0.9552  Val F1: 0.3365  (58.1s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 6/20 - Val Acc: 0.9628  Val F1: 0.3792  (59.4s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 7/20 - Val Acc: 0.9848  Val F1: 0.4521  (59.5s)
+  [new best val F1: 0.4521]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 8/20 - Val Acc: 0.9921  Val F1: 0.4773  (59.0s)
+  [new best val F1: 0.4773]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 9/20 - Val Acc: 0.9924  Val F1: 0.4841  (59.1s)
+  [new best val F1: 0.4841]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 10/20 - Val Acc: 0.9922  Val F1: 0.4798  (59.1s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 11/20 - Val Acc: 0.9926  Val F1: 0.4830  (58.8s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 12/20 - Val Acc: 0.9932  Val F1: 0.4886  (59.2s)
+  [new best val F1: 0.4886]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 13/20 - Val Acc: 0.9931  Val F1: 0.4886  (58.6s)
+  [new best val F1: 0.4886]
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 14/20 - Val Acc: 0.9924  Val F1: 0.4847  (58.3s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 15/20 - Val Acc: 0.9929  Val F1: 0.4876  (58.7s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 16/20 - Val Acc: 0.9921  Val F1: 0.4817  (59.1s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 17/20 - Val Acc: 0.9912  Val F1: 0.4740  (59.5s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 18/20 - Val Acc: 0.9916  Val F1: 0.4794  (59.6s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 19/20 - Val Acc: 0.9922  Val F1: 0.4829  (59.4s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] Round 20/20 - Val Acc: 0.9922  Val F1: 0.4822  (59.1s)
+  [checkpoint saved -> classical42_cfgC_seed51_ckpt.pt]
+[classical42_cfgC_seed51] FINAL (val F1=0.4886) -> Test Acc: 0.7283  Test macro-F1(5): 0.2928
+
+--- FEDERATED: classical12_cfgC_seed51 ---
+[classical12_cfgC_seed51] Round 1/20 - Val Acc: 0.9824  Val F1: 0.4106  (59.5s)
+  [new best val F1: 0.4106]
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 2/20 - Val Acc: 0.9704  Val F1: 0.4175  (59.1s)
+  [new best val F1: 0.4175]
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 3/20 - Val Acc: 0.9807  Val F1: 0.4116  (58.9s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 4/20 - Val Acc: 0.9874  Val F1: 0.4896  (58.0s)
+  [new best val F1: 0.4896]
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 5/20 - Val Acc: 0.9820  Val F1: 0.5003  (58.8s)
+  [new best val F1: 0.5003]
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 6/20 - Val Acc: 0.9822  Val F1: 0.4637  (59.5s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 7/20 - Val Acc: 0.9819  Val F1: 0.4522  (59.2s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 8/20 - Val Acc: 0.9752  Val F1: 0.4640  (59.6s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 9/20 - Val Acc: 0.9692  Val F1: 0.4700  (59.3s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 10/20 - Val Acc: 0.9539  Val F1: 0.4596  (59.2s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 11/20 - Val Acc: 0.9687  Val F1: 0.4025  (59.1s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 12/20 - Val Acc: 0.9303  Val F1: 0.3412  (59.1s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 13/20 - Val Acc: 0.8305  Val F1: 0.4001  (59.0s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 14/20 - Val Acc: 0.9430  Val F1: 0.4116  (58.0s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 15/20 - Val Acc: 0.9364  Val F1: 0.3566  (58.5s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 16/20 - Val Acc: 0.9320  Val F1: 0.4542  (58.6s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 17/20 - Val Acc: 0.9276  Val F1: 0.3978  (59.2s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 18/20 - Val Acc: 0.9095  Val F1: 0.3268  (58.9s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 19/20 - Val Acc: 0.9133  Val F1: 0.3081  (58.7s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] Round 20/20 - Val Acc: 0.8546  Val F1: 0.2910  (58.6s)
+  [checkpoint saved -> classical12_cfgC_seed51_ckpt.pt]
+[classical12_cfgC_seed51] FINAL (val F1=0.5003) -> Test Acc: 0.6935  Test macro-F1(5): 0.2724
+
+======================================================================
+ALL RUNS COMPLETE
+======================================================================
+quantum_cfgA_seed48                           Acc=0.8613  F1=0.2707
+classical42_cfgA_seed48                       Acc=0.9157  F1=0.2600
+classical12_cfgA_seed48                       Acc=0.7912  F1=0.2679
+quantum_cfgB_seed48                           Acc=0.8037  F1=0.2699
+classical42_cfgB_seed48                       Acc=0.9496  F1=0.3467
+classical12_cfgB_seed48                       Acc=0.8937  F1=0.3024
+quantum_cfgC_seed48                           Acc=0.9097  F1=0.2826
+classical42_cfgC_seed48                       Acc=0.8551  F1=0.2740
+classical12_cfgC_seed48                       Acc=0.8998  F1=0.1945
+quantum_cfgA_seed49                           Acc=0.9435  F1=0.3511
+classical42_cfgA_seed49                       Acc=0.9249  F1=0.3074
+classical12_cfgA_seed49                       Acc=0.9577  F1=0.3710
+quantum_cfgB_seed49                           Acc=0.9246  F1=0.3335
+classical42_cfgB_seed49                       Acc=0.9327  F1=0.3605
+classical12_cfgB_seed49                       Acc=0.9403  F1=0.3444
+quantum_cfgC_seed49                           Acc=0.9221  F1=0.3491
+classical42_cfgC_seed49                       Acc=0.9224  F1=0.4118
+classical12_cfgC_seed49                       Acc=0.9157  F1=0.3517
+quantum_cfgA_seed50                           Acc=0.9330  F1=0.3203
+classical42_cfgA_seed50                       Acc=0.9787  F1=0.3738
+classical12_cfgA_seed50                       Acc=0.8946  F1=0.2930
+quantum_cfgB_seed50                           Acc=0.9583  F1=0.3438
+classical42_cfgB_seed50                       Acc=0.9000  F1=0.3004
+classical12_cfgB_seed50                       Acc=0.8988  F1=0.3004
+quantum_cfgC_seed50                           Acc=0.9303  F1=0.3320
+classical42_cfgC_seed50                       Acc=0.8595  F1=0.2884
+classical12_cfgC_seed50                       Acc=0.9282  F1=0.3386
+quantum_cfgA_seed51                           Acc=0.7372  F1=0.2691
+classical42_cfgA_seed51                       Acc=0.7435  F1=0.2730
+classical12_cfgA_seed51                       Acc=0.7400  F1=0.2759
+quantum_cfgB_seed51                           Acc=0.7173  F1=0.2674
+classical42_cfgB_seed51                       Acc=0.7295  F1=0.2625
+classical12_cfgB_seed51                       Acc=0.7088  F1=0.2915
+quantum_cfgC_seed51                           Acc=0.6408  F1=0.2680
+classical42_cfgC_seed51                       Acc=0.7283  F1=0.2928
+classical12_cfgC_seed51                       Acc=0.6935  F1=0.2724
+
+Saved to /content/drive/MyDrive/quantum_fl_ecg/results_v7_fed2
