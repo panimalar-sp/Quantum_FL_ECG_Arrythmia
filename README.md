@@ -352,26 +352,10 @@ stored results (rather than retraining) is exact.
 
 ---
 
-## 9. Limitations of the study
 
-* The five clients are simulated by splitting one public database (44 subjects);
-  this is not a multi-institution deployment.
-* Heterogeneity between clients was not varied, no other aggregation rule was
-  tried, and no external cohort was evaluated.
-* Class Q rests almost entirely on one paced recording, so Q-detection results
-  do not generalize across subjects.
-* The difference between Configurations A, B and C includes local epochs; the
-  factorial and local-epoch runs (three seeds) separate the factors only
-  partly.
-* The circuit is simulated on classical hardware; the timing comparison says
-  nothing about hardware execution.
 
----
-
-## 10. Citation, license, archive
+## 9. Citation, license, archive
 
 Please cite the manuscript (see `CITATION.cff`) and the MIT-BIH database
 (Moody and Mark, 2001; Goldberger et al., 2000). The code is released under the
-MIT License for research use. A permanent archive of the code, result files,
-checkpoints and per-beat prediction files will be deposited on Zenodo
-(DOI: *to be added at release*).
+MIT License for research use. 
