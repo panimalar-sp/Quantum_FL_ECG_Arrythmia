@@ -1,100 +1,83 @@
-# Reviewer concerns -> code changes
+# Change log: pipeline versions and corrections
 
-This file maps specific concerns raised in peer review to what actually
-changed (or needs to change) in this codebase, with file-level pointers so a
-reviewer can verify directly rather than take the manuscript's word for it.
+This file records where earlier versions of the pipeline differed from the
+current one, so that old result files and old scripts kept in the repository
+are not mistaken for current ones. Current results are the ones listed in
+section 5 of `README.md`.
 
-## 1. Pipeline correction history (leaky -> corrected)
+## 1. Pipeline versions
 
-An earlier iteration of this project's pipeline had three issues, each fixed
-in a later script version:
+| Version | Scripts | Status |
+|---|---|---|
+| v2 to v5 | `src/quantum_fl_ecg_v2.py` ... `v5.py` | Kept for provenance only. Early preprocessing split beats rather than recordings, and `v2` to `v4` compared the 12-parameter circuit with a 42-parameter classical layer only. |
+| v6 | `rerun_corrected_pipeline.py` | Recording-level splits, same-subject recordings merged before client assignment, Classical12 added. Seeds 42 and 44 from this version are identical to v7 (see below). Its seed-43 results are superseded. |
+| v7 | `rerun_v7.py` | Current pipeline. All reported results come from it (or from v6 where the two coincide). |
 
-| Issue | Where it lived | Fix | Where the fix lives |
-|---|---|---|---|
-| Beats from the same patient recording could appear in both a client's train and test split | early preprocessing in `quantum_fl_ecg_v2.py` | Split at the **recording level**, never the beat level, within each client | `quantum_fl_ecg_v5.py` / `rerun_corrected_pipeline.py` |
-| Two recordings from the same subject (201, 202) could be assigned to different clients | client-assignment logic in `v2`-`v4` | Merge same-subject recordings into one unit before client assignment, so they can't be split across clients | `rerun_corrected_pipeline.py` (`RECORDS` + subject-merge logic) |
-| Quantum circuit (12 trainable rotation angles) was compared only against a 42-parameter classical layer | `v2`-`v4` | Added `Classical12-FL`, a second baseline with the *exact* same parameter count (12: a per-dimension scale + bias) | `rerun_corrected_pipeline.py` (Classical12 variant) |
+### Changes introduced in v5 and v6
 
-`src/quantum_fl_ecg_v2.py` through `v5.py` are kept in this repo, unedited
-apart from path portability, specifically so a reviewer can diff them against
-`rerun_corrected_pipeline.py` and see these three changes land, rather than
-just reading a prose claim in the Discussion section.
+| Issue | Fix |
+|---|---|
+| Beats of one recording could fall into both train and test of a client. | Splits are made per recording, never per beat, within each client. |
+| Recordings of one subject (201 and 202) could be assigned to different clients. | They are merged into one unit before client assignment. |
+| The 12-parameter circuit was compared only with a 42-parameter classical layer. | Added Classical12, a per-dimension scale and bias with the same 12 parameters. |
 
-**Open item, not yet verified in code by this write-up:** whether the
-subject-merge logic that keeps record pairs like 201/202 on the same *client*
-also guarantees they land in the same *train/val/test split* within that
-client. This needs to be checked directly against the partitioning function in
-`rerun_corrected_pipeline.py` (search for where `RECORDS` are assigned to
-`train`/`val`/`test` after client assignment) before responding to this
-specific reviewer concern.
+### Change introduced in v7
 
-## 2. "Leak-free" hyperparameter claim
+With v6 and seed 43, record 201 landed in the training split and record 202
+(same subject) in the test split of the same client. `rerun_v7.py` moves the
+pair together only when the v6 assignment would have separated it. Seeds 42
+and 44 therefore reproduce v6 exactly, and only seed 43 differs. The v6
+seed-43 results are kept under `results_v6/` but are not used in any
+summary; `verify_split_integrity.py` reports the failure on them by design.
 
-The oversampling multipliers, class-weighting formula, and learning rates used
-in all three configurations (Table 6) were originally selected during earlier
-development that observed test-set performance. This is acknowledged in the
-manuscript (Section 6) but is **not yet re-derived** using a strictly
-validation-only procedure anywhere in this codebase. No script here currently
-performs nested/held-out hyperparameter search. This remains an open rerun,
-not a completed fix.
+## 2. Definition of macro-F1
 
-## 3. Per-class metrics and confusion matrices
+Macro-F1 is the mean of the per-class F1 over all five AAMI classes. A class
+with no test beats or no correct predictions contributes 0. Some early result
+files stored a `test_f1_macro` averaged only over classes present in the test
+set (four of five for some partitions). All summaries now use the five-class
+value, computed by `compute_statistics_v7.py` from the stored confusion
+matrices. The majority-class baseline is F1 of class N divided by 5.
 
-`src/reevaluate_confusion_matrices.py` computes full per-class precision,
-recall, F1, and the 5x5 confusion matrix for **all 33 runs** (27 federated +
-6 centralized), saved to
-`results/confusion_matrices/full_results_with_confusion.json`. The manuscript
-currently shows this for only 3 representative runs (Fig. 9) and its
-Limitations section (Section 6) incorrectly states this data "was not
-generated" for the remaining runs — it was. This is a manuscript-text fix,
-not a code gap: the full per-run, per-class table can be built directly from
-the JSON already in this repo without rerunning anything.
+## 3. Hyperparameters
 
-## 4. Numerical inconsistencies in the manuscript (confirmed via `src/compute_statistics.py`)
+The oversampling multipliers, the class-weighting formula and the learning
+rate of the three configurations were chosen during development, when test
+performance was visible. They were not re-derived afterwards. A
+validation-only comparison of learning rates and oversampling scale was run
+for Configuration C (`results_tune_*`, summarised by
+`select_hyperparameters.py`, which reads only `best_val_f1`). The reported
+runs keep the original settings. Seeds 45 to 51 were run after the settings
+were fixed and were not used for any decision.
 
-Running `python src/compute_statistics.py` against
-`results/confusion_matrices/full_results_with_confusion.json` reproduces
-Table 9 exactly:
+## 4. Randomness
 
-```
-Quantum vs Classical42-FL: mean +0.0152, SD 0.0880, t(8)=0.52, p=0.617
-Quantum vs Classical12-FL: mean +0.0265, SD 0.0397, t(8)=2.00, p=0.080
-```
+* The run seed fixes the partition of recordings to clients, the
+  train/validation/test split and the oversampling draw. It does not seed
+  the initialization of model weights in the main runs, so retraining the
+  same seed gives slightly different numbers. Stored confusion matrices
+  and per-beat predictions are exact records of the reported runs.
+* `QFL_INIT_SEED` (added later, used only for the initialization-variance
+  runs `v7_var1`, `v7_var2`) fixes the initialization separately from the
+  partition. `QFL_LOCAL_EPOCHS` (used for `v7_ep2`) sets the number of local
+  epochs. Neither is set in the main runs.
 
-This confirms a real, previously-unflagged inconsistency: the manuscript's
-Abstract and Section 4.1 prose instead report SD = 0.107 / 0.046 and mean
-+0.030 against Classical12-FL. Those numbers come from
-`results/all_results_v6.json`'s own `test_f1_macro` field, which for the 9
-runs at seed 44 averages only over AAMI classes with test-set support (4 of
-5), not all 5 as Section 3.10 defines macro-F1. Table 7/Table 9 use the
-correct 5-class ("harmonized") value; the Abstract/Section 4.1 prose does
-not. **Fix:** update the Abstract and Section 4.1 text to SD = 0.088 / 0.040
-and mean +0.0265, matching Table 9, rather than rerunning anything.
+## 5. Run counts and bookkeeping
 
-The manuscript's separate "36 runs" reference in Section 6 is also wrong —
-the design is 27 federated + 6 centralized = 33 runs, matching the 33 keys in
-`full_results_with_confusion.json`.
+* Federated main runs: ten seeds (42 to 51), three configurations, three
+  variants, 90 runs. Centralized: ten seeds, three variants, 30 runs.
+  Per-beat predictions are exported for 222 runs (`predictions/`).
+* The commit message of the factorial results reads "seed 42,43,45". The file
+  holds seeds 42, 43 and 44.
+* The earlier text describing 33 runs (27 federated and 6 centralized)
+  refers to the three-seed stage and is out of date. `README.md` section 2
+  gives the current counts.
+* `results/factorial_results_OLD_4class_seed44.json` (if present locally) is a
+  superseded file using the four-class macro-F1 and is not in the repository.
 
-## 5. Incomplete ablations
+## 6. Data handling
 
-- `src/qubit_ablation.py` -> `results/qubit_ablation_summary.json`: complete
-  (4/6/8-qubit comparison, federated and centralized, Configuration B).
-- `src/seed_variance.py` -> `results/seed_variance_summary.json`: complete
-  (Configuration B, 3 seeds, quantum vs. classical).
-- `src/factorial_ablation.py`: **incomplete**. The script's own docstring
-  describes a 2x2 design (weighting x oversampling) x 3 seeds x 3 variants =
-  36 runs, isolating the confound the manuscript's Configuration A/B/C
-  comparison explicitly admits it cannot isolate (Section 3.12). Only 3 of
-  those 36 runs have finished (condition A1, seed 42, all 3 variants); no
-  summary file exists. This is the single most load-bearing unfinished piece
-  of work for responding to the "confounded sensitivity analysis" reviewer
-  comment — it should not be cited as resolving that comment until it
-  actually finishes.
-
-## 6. Source code and reproducibility
-
-This repository itself is the response to the "no accessible repository"
-reviewer comment. See `README.md` for the script-to-manuscript mapping,
-`requirements.txt` for dependencies (versions still need to be pinned from
-the actual run environment), and `data/download_mitbih.py` for a
-non-redistributing way to reproduce the raw dataset.
+Records 102, 104 and 107 are not used (45 of 48 recordings). Record 114 has
+its channels in a different order, so the first channel there is V5. Record
+217 is paced and is retained. See section 7 of `README.md` for the class
+counts.
