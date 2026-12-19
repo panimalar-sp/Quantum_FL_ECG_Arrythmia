@@ -1,7 +1,6 @@
 # Quantum feature extraction in federated learning for ECG arrhythmia classification
 
-Code, run logs and machine-readable results for the manuscript *Quantum Feature
-Extraction in Federated Learning for Multi-Center ECG Arrhythmia Classification*.
+Code, run logs and machine-readable results for the manuscript *An Evaluation of Robustness in Quantum Feature Extraction for Federated ECG Arrhythmia Classification Across Class-Imbalance Handling Strategies*.
 
 The study compares a hybrid model whose intermediate feature-transformation
 block is a six-qubit variational quantum circuit (Quantum-FL) with two
